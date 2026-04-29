@@ -1,0 +1,340 @@
+{
+  "kkkaartz": {
+    "balance": 120.79999999999998,
+    "profit": 120.79999999999998,
+    "deposits": [],
+    "withdrawals": [],
+    "tasksCompleted": 40,
+    "tasks": [
+      {
+        "id": "TASK1776933388946",
+        "amount": 2.77,
+        "totalAmount": 268.33,
+        "date": "4/23/2026, 11:36:28 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933863772",
+        "amount": 2.56,
+        "totalAmount": 183.73,
+        "date": "4/23/2026, 11:44:23 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933873013",
+        "amount": 2.75,
+        "totalAmount": 203.8,
+        "date": "4/23/2026, 11:44:33 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933927072",
+        "amount": 2.14,
+        "totalAmount": 225.12,
+        "date": "4/23/2026, 11:45:27 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933954757",
+        "amount": 3.85,
+        "totalAmount": 200.86,
+        "date": "4/23/2026, 11:45:54 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933963876",
+        "amount": 3.34,
+        "totalAmount": 266.98,
+        "date": "4/23/2026, 11:46:03 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933972003",
+        "amount": 2.25,
+        "totalAmount": 180.07,
+        "date": "4/23/2026, 11:46:12 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933979050",
+        "amount": 2.85,
+        "totalAmount": 259.27,
+        "date": "4/23/2026, 11:46:19 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933988212",
+        "amount": 3.54,
+        "totalAmount": 227.44,
+        "date": "4/23/2026, 11:46:28 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776933998460",
+        "amount": 3.61,
+        "totalAmount": 241.92,
+        "date": "4/23/2026, 11:46:38 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934014109",
+        "amount": 3.62,
+        "totalAmount": 276.27,
+        "date": "4/23/2026, 11:46:54 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934021276",
+        "amount": 2.37,
+        "totalAmount": 194.37,
+        "date": "4/23/2026, 11:47:01 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934029187",
+        "amount": 3.41,
+        "totalAmount": 240.87,
+        "date": "4/23/2026, 11:47:09 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934036903",
+        "amount": 2.85,
+        "totalAmount": 210.53,
+        "date": "4/23/2026, 11:47:16 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934043984",
+        "amount": 3.44,
+        "totalAmount": 272.69,
+        "date": "4/23/2026, 11:47:23 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934052480",
+        "amount": 1.67,
+        "totalAmount": 204.44,
+        "date": "4/23/2026, 11:47:32 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934061664",
+        "amount": 2.23,
+        "totalAmount": 206.98,
+        "date": "4/23/2026, 11:47:41 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934074472",
+        "amount": 2.64,
+        "totalAmount": 184.12,
+        "date": "4/23/2026, 11:47:54 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934082387",
+        "amount": 3.73,
+        "totalAmount": 170.46,
+        "date": "4/23/2026, 11:48:02 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934092325",
+        "amount": 2.77,
+        "totalAmount": 196.05,
+        "date": "4/23/2026, 11:48:12 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934099156",
+        "amount": 3.78,
+        "totalAmount": 171.24,
+        "date": "4/23/2026, 11:48:19 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934105352",
+        "amount": 3.12,
+        "totalAmount": 237.14,
+        "date": "4/23/2026, 11:48:25 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934112217",
+        "amount": 3.46,
+        "totalAmount": 286.72,
+        "date": "4/23/2026, 11:48:32 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934119022",
+        "amount": 3.6,
+        "totalAmount": 284.27,
+        "date": "4/23/2026, 11:48:39 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934125789",
+        "amount": 3.64,
+        "totalAmount": 203.98,
+        "date": "4/23/2026, 11:48:45 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934132920",
+        "amount": 2.97,
+        "totalAmount": 213.32,
+        "date": "4/23/2026, 11:48:52 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934141625",
+        "amount": 3.15,
+        "totalAmount": 192.16,
+        "date": "4/23/2026, 11:49:01 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934148840",
+        "amount": 3.87,
+        "totalAmount": 222.57,
+        "date": "4/23/2026, 11:49:08 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934155747",
+        "amount": 1.86,
+        "totalAmount": 264.71,
+        "date": "4/23/2026, 11:49:15 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934162936",
+        "amount": 3.82,
+        "totalAmount": 254.04,
+        "date": "4/23/2026, 11:49:22 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934169771",
+        "amount": 3.76,
+        "totalAmount": 271.73,
+        "date": "4/23/2026, 11:49:29 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934176270",
+        "amount": 2.75,
+        "totalAmount": 264.88,
+        "date": "4/23/2026, 11:49:36 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934184629",
+        "amount": 2.46,
+        "totalAmount": 193.68,
+        "date": "4/23/2026, 11:49:44 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934191691",
+        "amount": 2.53,
+        "totalAmount": 269.88,
+        "date": "4/23/2026, 11:49:51 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934199198",
+        "amount": 3.13,
+        "totalAmount": 228.08,
+        "date": "4/23/2026, 11:49:59 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934207238",
+        "amount": 3.78,
+        "totalAmount": 229.92,
+        "date": "4/23/2026, 11:50:07 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934215391",
+        "amount": 2.72,
+        "totalAmount": 249.59,
+        "date": "4/23/2026, 11:50:15 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934222646",
+        "amount": 2.85,
+        "totalAmount": 240.57,
+        "date": "4/23/2026, 11:50:22 AM",
+        "status": "Completed",
+        "description": "Task"
+      },
+      {
+        "id": "TASK1776934229722",
+        "amount": 2.15,
+        "totalAmount": 278.99,
+        "date": "4/23/2026, 11:50:29 AM",
+        "status": "Completed",
+        "description": "Task"
+      }
+    ]
+  },
+  "lost": {
+    "balance": 2.05,
+    "profit": 2.05,
+    "tasksCompleted": 1,
+    "deposits": [],
+    "withdrawals": [],
+    "tasks": [
+      {
+        "id": "TASK1776934462483",
+        "amount": 2.05,
+        "totalAmount": 168.48,
+        "date": "4/23/2026, 11:54:22 AM",
+        "status": "Completed",
+        "description": "Task"
+      }
+    ]
+  }
+}
